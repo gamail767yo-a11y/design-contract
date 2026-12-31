@@ -1,0 +1,51 @@
+{
+  "after": {
+    "file_sha256": "e7445ebf6a6420e9d0e81bfa192984fc3f204de378aa39bfacb773f226e2299c",
+    "rgb_sha256": "832193c3eb3fb870c3b6a22a56afce5a3ab1fc15bd8f00530a7f31853b6597c5",
+    "source_format": "rgb8"
+  },
+  "authorized": false,
+  "before": {
+    "file_sha256": "8bccdb3f4b289b414d28791e0b13344811f4e2a48d78ecad1f163615673a35fa",
+    "rgb_sha256": "8dfb2e57d9dcd03ef1d92479bfe28828e228d15c67f74d1543b5daee4bf18edf",
+    "source_format": "rgb8"
+  },
+  "capture_freshness_verified": false,
+  "comparison_sha256": "f1f5c2bc8d5ff318cfac894b9fb5d68dff0100e6364eec9fc6bddee85c6864ac",
+  "live_ready": false,
+  "live_site_verified": false,
+  "metrics": {
+    "allowed_change_bounds": null,
+    "allowed_pixels": 0,
+    "changed_area_ppm": 1534,
+    "changed_in_allowed_pixels": 0,
+    "changed_in_protected_pixels": 1988,
+    "changed_pixels": 1988,
+    "max_channel_delta": 229,
+    "protected_change_bounds": {
+      "height_px": 62,
+      "width_px": 274,
+      "x_px": 215,
+      "y_px": 305
+    },
+    "protected_changed_area_ppm": 1534,
+    "protected_pixels": 1296000,
+    "total_pixels": 1296000
+  },
+  "mode": "local_user_selected_pair",
+  "owner_authenticated": false,
+  "policy": {
+    "allowed_rectangles": [],
+    "comparison": "strict_rgb8_any_nonzero_channel_difference",
+    "height_px": 900,
+    "require_change": false,
+    "schema": "design-contract.user-png.v0.3",
+    "width_px": 1440
+  },
+  "policy_sha256": "9bfaf87cc364575e023cfcc3cfa734655cdc59ce06573100ca2e3315099c29bf",
+  "promoted": false,
+  "reason": "protected_pixels_changed",
+  "schema": "design-contract.user-png.v0.3",
+  "source_authenticated": false,
+  "status": "FAIL"
+}
