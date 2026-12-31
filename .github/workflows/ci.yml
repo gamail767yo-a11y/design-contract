@@ -27,3 +27,12 @@ jobs:
         run: |
           python -m design_contract.comparison --bundle evidence/northwind-fixture --expected-batch-sha256 e026b15a6b3be69f5088907052ca71fd67621856367628127c7e7fc9a9ff0f84 --revision approved-cta --output local-approved
           python -c "import json; from pathlib import Path; s=json.loads(Path('local-approved/comparison.json').read_text()); assert s['contract_fixture_outcome']=='pass' and not s['authorized']; assert all(x['changed_in_protected_pixels']==0 for x in s['comparisons'])"
+      - name: Check explicitly selected screenshot pair and protect focus pixels
+        run: |
+          python -m design_contract.check --before evidence/northwind-fixture/base-mobile-rest.png --after evidence/northwind-fixture/approved-cta-mobile-rest.png --allow 20,327,260,49 --require-change --output local-review
+          set +e
+          python -m design_contract.check --before evidence/northwind-fixture/base-mobile-keyboard.png --after evidence/northwind-fixture/focus-loss-mobile-keyboard.png --summary-only --output local-review-fail
+          status=$?
+          set -e
+          test "$status" -eq 1
+          python -c "import json; from pathlib import Path; a=json.loads(Path('local-review/report.json').read_text()); f=json.loads(Path('local-review-fail/report.json').read_text()); assert a['status']=='PASS' and a['metrics']['changed_in_protected_pixels']==0; assert f['status']=='FAIL' and f['metrics']['changed_in_protected_pixels']==1988 and not f['authorized']"

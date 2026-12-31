@@ -2,23 +2,15 @@
 
 **Change only what you meant to change.**
 
-A local-first, evidence-driven UI regression gate that separates an intended
-revision from protected layout, semantic, interaction and pixel changes. Lock
-a selected baseline, compare the exact declared edit and inspect what changed
-without turning a missing capture or an aesthetic score into a pass.
+A local-first **visual regression gate for human and AI-assisted UI edits**. Compare your own before/after PNG screenshots and declare which rectangles may change. One changed RGB pixel outside that scope fails the check. No browser service, API key, account, agent integration or upload needed.
 
-[![Actual before-and-after fixture comparison](docs/media/design-approved-cta-1440-pair.png)](examples/approved-cta/comparison.html)
+`v0.3 candidate` · `Python 3.12+` · `Local PNG check` · `JSON + offline HTML` · `MIT`
 
-[Watch the 37-second walkthrough](docs/media/design-contract-demo.mp4) ·
-[English captions](docs/media/design-contract-demo.srt) · [Quickstart](#quickstart) ·
-[Evidence model](#evidence-model) ·
-[Limitations](#limitations)
+[![Actual local user-pair CLI report: 1,392 allowed changes and 0 protected](docs/media/v03-screenshot-report.png)](docs/user-screenshot-check.md)
 
-> **v0.2 experimental offline release.** The included actual browser captures
-> are of an original fixed synthetic page, Northwind Review. The example
-> `PASS` is a result for selected fixture bytes and declared rules, not live
-> website verification, design quality certification, source authentication,
-> owner approval, or permission to deploy.
+[Try your screenshots](#quickstart) · [Examples and scope](docs/user-screenshot-check.md) · [Original fixture walkthrough](docs/media/design-contract-demo.mp4) · [Evidence model](#evidence-model-archived-fixture)
+
+> **The new v0.3 candidate compares explicitly selected local PNG files; the independently pinned v0.2 synthetic fixture workflow remains separate and unchanged.** A pixel-scope PASS only describes the supplied samples and declared scope. It does not certify design quality, a live website, source authenticity, accessibility or permission to deploy.
 
 ## Why it exists
 
@@ -41,17 +33,50 @@ measurable protection checks separate from visual taste.
 
 ## Quickstart
 
-Requirements: Python **3.12+**. The core normalized fixture has no runtime
-third-party dependencies. The actual PNG visual review requires Pillow (the
-release was verified with `13.0.0`). Node.js is used for deterministic DOM tests.
+On Python **3.12+**, clone and install the pinned PNG decoder. Linux tested for this candidate; no fresh macOS/Windows run claimed.
 
 ```bash
+git clone https://github.com/gamail767yo-a11y/design-contract.git
+cd design-contract
 python -m venv .venv
-# macOS / Linux
-source .venv/bin/activate
-# Windows PowerShell: .venv\Scripts\Activate.ps1
+source .venv/bin/activate  # Windows: .venv\Scripts\Activate.ps1
 python -m pip install -r requirements-visual.txt
 ```
+
+### Compare your own screenshots
+
+Capture `before.png` and `after.png` at the same browser viewport, device scale, theme and state. Coordinates are physical screenshot pixels, not CSS units. Example: permit only a 260 × 49 px button starting at pixel `(222,312)` on this screenshot:
+
+```bash
+python -m design_contract.check --before before.png --after after.png \
+  --allow 222,312,260,49 --require-change --output local-review
+```
+
+Open `local-review/review.html` for the before/after, exact difference heatmap and declared-region map. Every changed pixel is counted. `report.json` is designed for local or CI use ('PASS' / 'FAIL'); the exit status is **0 = pass, 1 = fail, 2 = invalid/incomplete**. Output folders must be new.
+
+- Repeat `--allow X,Y,W,H` for up to 32 rectangles. Overlaps count once; omit it to protect the entire screenshot.
+- `--require-change` catches a no-op; omit it if identical captures are acceptable.
+- `--summary-only` omits images from the local output; the JSON still identifies the bounds of allowed and protected changes.
+- `--before-sha256`, `--after-sha256` and `--policy-sha256` bind to independently recorded expected digests, when available. They are optional and do not authenticate who selected the captures.
+
+Use the exact included pair to try it without your own files:
+
+```bash
+python -m design_contract.check \
+  --before evidence/northwind-fixture/base-desktop-rest.png \
+  --after evidence/northwind-fixture/approved-cta-desktop-rest.png \
+  --allow 222,312,260,49 --require-change --output local-review
+```
+
+This produces **1,392 changed pixels, all allowed, zero protected changes**. Download the [actual allowed review](examples/user-pair-allowed/review.html) or [protected-failure review](examples/user-pair-fail/review.html) and open locally (GitHub file views are not HTML hosts). The protected keyboard-focus regression instead yields **1,988 protected changes** when no allowed rectangles are provided. Both numbers were derived from the exact selected original fixtures, not a marketing mockup.
+
+**Privacy:** the default HTML report embeds both selected screenshots; it is intended for local inspection, not automatic sharing. Use `--summary-only` when screenshots should not be included (hashes and region coordinates still identify the selected evidence).
+
+Read [the screenshot contract and supported PNG input rules](docs/user-screenshot-check.md) for precise limitations, examples, comparison with other tools and error handling.
+
+## Archived v0.2 fixture workflow
+
+The prior independently pinned synthetic capture workflow is available separately. It also checks normalized layout and semantic observations and includes desktop/mobile and keyboard/rest states. These remain fixture evidence, not features of the new arbitrary screenshot pair command. Node.js is used for the deterministic DOM tests.
 
 ### 1. Inspect the contract states
 
@@ -113,7 +138,7 @@ an interactive HTML host. The previews are self-contained.
 | Mobile overflow | [HTML](examples/overflow/comparison.html) | [JSON](examples/overflow/comparison.json) |
 | Missing viewport | [Field audit HTML](examples/field-audit-missing-viewport/audit.html) | [Field audit JSON](examples/field-audit-missing-viewport/report.json) |
 
-## Evidence model
+## Evidence model (archived fixture)
 
 ```text
  selected baseline + exact intent + independently pinned fixture batch
@@ -142,10 +167,9 @@ Implementation details: [core contract](docs/CORE-CONTRACT.md),
 
 ## Limitations
 
-- The actual PNG comparison CLI is restricted to the bundled, independently
-  pinned original synthetic Northwind fixture. It is not a general URL crawler,
-  user screenshot importer or production-site browser extension.
-- Capture profiles are fixed to desktop 1440×900 and mobile 390×844 fixtures.
+- `design_contract.check` compares explicitly selected local PNG pairs only: same dimensions, single-frame, non-interlaced RGB8 or opaque RGBA8, bounded to 4,194,304 pixels and 4096 px per dimension. It does not launch a browser or infer screenshot source, timing, layout semantics, visual meaning, or authorization.
+- `design_contract.comparison` stays restricted to the independently pinned original synthetic fixture. It is not a general URL crawler or production-site browser extension.
+- The archived fixture capture profiles are fixed to desktop 1440×900 and mobile 390×844.
   The visual comparator uses exact RGB equality; it does not estimate perceptual
   similarity or design quality and does not establish full accessibility.
 - Capture digests prove exact selected bytes, not observer identity or the truth
@@ -168,6 +192,8 @@ freshness limits, DOM controls, and exclusive output creation). Representative
 actual browser reports were separately exercised at 1440, 390 and 320 CSS px;
 see [validation](docs/VALIDATION.md). The release tests do not prove live site
 behavior or production compatibility.
+
+The v0.3 candidate adds **44 tests** for the selected-pair workflow (171 local tests total). The [candidate validation](docs/user-screenshot-check.md) records new evidence separately from the prior release.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
