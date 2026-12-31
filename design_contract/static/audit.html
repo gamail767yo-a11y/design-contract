@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-{{HASH}}'; img-src 'none'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Design Contract — Revision audit</title>
+<style>{{CSS}}</style>
+</head>
+<body>
+<a class="skip" href="#audit">Skip to revision audit</a>
+<header class="masthead">
+  <div class="brand"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 4H4v24h3M25 4h3v24h-3" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M10 8h12v5H10zm0 10h8v6h-8z" fill="currentColor"/></svg><div><strong>Design Contract</strong><small>Revision audit / Fixture</small></div></div>
+  <nav aria-label="Audit sections"><a href="#intent">Intent</a><a href="#coverage">Evidence</a><a href="#targets">Targets</a></nav>
+  <span class="mode"><span aria-hidden="true" class="mode-dot"></span> Offline report</span>
+</header>
+<main id="audit">
+  <section class="headline">
+    <div><p class="kicker">Contract verification / Revision audit</p><h1>What changed?</h1><p class="subhead">Review the recorded edit scope against protected design constraints and missing evidence.</p></div>
+    <div class="outcome" id="outcome">
+      <span class="outcome-label">Fixture outcome</span><strong id="outcome-word">Unknown</strong><p id="outcome-detail"></p>
+    </div>
+  </section>
+  <section class="decision-strip" aria-label="Audit capability">
+    <div><strong>No promotion authorized</strong><p>Fixture findings are not approval of a live website or permission to change it.</p></div><button type="button" disabled class="button">Promote candidate unavailable</button>
+  </section>
+  <section id="intent" class="section" aria-labelledby="intent-heading">
+    <div class="section-head"><div><h2 id="intent-heading">Recorded intent &amp; baseline</h2><p>The report is bound to opaque fixture identities, not a live checkout or site.</p></div><span class="paper-tag">Synthetic scope</span></div>
+    <div class="contract-grid">
+      <div class="binding">
+        <header><p class="kicker">Baseline</p><h3>Protected revision</h3></header><div id="baseline-binding"></div>
+      </div>
+      <div class="binding candidate">
+        <header><p class="kicker">Candidate</p><h3>Proposed revision</h3></header><div id="candidate-binding"></div>
+      </div>
+      <article class="intent-note">
+        <h3>Owner intent (fixture)</h3><p id="intent-detail"></p><div id="intent-list"></div><p class="small">Recorded allowed edit semantics only. No actual owner authorization is attached.</p>
+      </article>
+    </div>
+  </section>
+  <section id="coverage" class="section" aria-labelledby="coverage-heading">
+    <div class="section-head"><div><h2 id="coverage-heading">Evidence coverage</h2><p>Outcomes are field-level checks, not aesthetic scores.</p></div><span class="paper-tag">Recorded checks</span></div>
+    <div class="coverage-grid">
+      <div class="summary" id="summary"></div>
+      <div class="coverage" id="coverage-list"></div>
+    </div>
+    <div class="coverage-note" id="coverage-note"></div>
+  </section>
+  <section id="targets" class="section" aria-labelledby="targets-heading">
+    <div class="section-head"><div><h2 id="targets-heading">Target-level review</h2><p>Inspect each viewport/component and its individual field checks.</p></div></div>
+    <div class="audit-workspace">
+      <section class="target-index" aria-label="Protected and intended targets">
+        <header><h3>Target matrix</h3><span id="target-count" role="status"></span></header>
+        <div class="filters" aria-label="Filter targets" role="group">
+          <button type="button" class="filter" data-filter="all" aria-pressed="true" aria-controls="target-list">All</button>
+          <button type="button" class="filter" data-filter="protected" aria-pressed="false" aria-controls="target-list">Outside scope</button>
+          <button type="button" class="filter" data-filter="intent" aria-pressed="false" aria-controls="target-list">Intentional</button>
+          <button type="button" class="filter" data-filter="unknown" aria-pressed="false" aria-controls="target-list">Unknown</button>
+        </div>
+        <p id="selection-note" class="selection-note" role="status"></p>
+        <div class="target-header"><span>Viewport / component</span><span>Outcome</span></div>
+        <div id="target-list" class="target-list"></div>
+      </section>
+      <section id="target-detail" class="target-detail" tabindex="-1" aria-label="Selected target evidence"></section>
+    </div>
+  </section>
+  <section class="boundary"><h2>Evidence boundary</h2><p>Evaluation records can identify changed or missing contract fields. This viewer does not render the baseline or candidate website, re-run the capture, judge aesthetics, approve edits, or publish revisions. No screenshot is shown without an explicitly supported and verified source.</p></section>
+  <footer><span>Design Contract · read-only offline report</span><span>Opaque per-view identifiers · no remote actions</span></footer>
+</main>
+<noscript>This local report uses JavaScript to display fixture checks. No action or network endpoint is connected.</noscript>
+<script type="application/json" id="audit-model">{{MODEL}}</script>
+<script>{{SCRIPT}}</script>
+</body>
+</html>

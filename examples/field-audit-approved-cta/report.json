@@ -1,0 +1,1637 @@
+{
+  "authorized": false,
+  "baseline_digest": "dc-b8cfb608a1a88ebadd9ab097d24a41e9",
+  "baseline_revision": "dc-206ab28ed08c4672190a219455ed6f8c",
+  "candidate_revision": "dc-be11ff1b06674318716cb275470dcba9",
+  "intent_digest": "dc-31afa52445e3f8e11adaf0f0bdfd6f92",
+  "mode": "offline_fixture",
+  "outcome": "pass",
+  "promoted": false,
+  "schema": "design-contract.report.v1",
+  "site_id": "dc-9319b92bc3088c92d9ee5e45f5bc5c55",
+  "targets": [
+    {
+      "component_id": "dc-361cd69a963e68bc17323f10133d9cab",
+      "fields": [
+        {
+          "change": "unchanged",
+          "field_id": "layout.display",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.fully_in_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.intersects_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.rect",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.visible",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.tag",
+          "reason": "preserved",
+          "rule_id": "rule.exact_tag",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.text",
+          "reason": "preserved",
+          "rule_id": "rule.exact_text",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.background_color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_size",
+          "reason": "preserved",
+          "rule_id": "rule.font_size",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_weight",
+          "reason": "preserved",
+          "rule_id": "rule.font_weight",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.radius",
+          "reason": "preserved",
+          "rule_id": "rule.radius",
+          "status": "pass"
+        }
+      ],
+      "outcome": "pass",
+      "viewport_height_px": 900,
+      "viewport_id": "dc-879772219f0a26bd56a098fa3237490e",
+      "viewport_width_px": 1440
+    },
+    {
+      "component_id": "dc-43012fc5ee8677de54f24f219696c921",
+      "fields": [
+        {
+          "change": "unchanged",
+          "field_id": "layout.scroll_height",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.scroll_width",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.scroll_x",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.scroll_y",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.viewport_height",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.viewport_width",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        }
+      ],
+      "outcome": "pass",
+      "viewport_height_px": 900,
+      "viewport_id": "dc-879772219f0a26bd56a098fa3237490e",
+      "viewport_width_px": 1440
+    },
+    {
+      "component_id": "dc-39c1306e7c83cadcfb2f51d1152382d0",
+      "fields": [
+        {
+          "change": "unchanged",
+          "field_id": "layout.display",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.fully_in_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.intersects_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.rect",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.visible",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.tag",
+          "reason": "preserved",
+          "rule_id": "rule.exact_tag",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.text",
+          "reason": "preserved",
+          "rule_id": "rule.exact_text",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.background_color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_size",
+          "reason": "preserved",
+          "rule_id": "rule.font_size",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_weight",
+          "reason": "preserved",
+          "rule_id": "rule.font_weight",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.radius",
+          "reason": "preserved",
+          "rule_id": "rule.radius",
+          "status": "pass"
+        }
+      ],
+      "outcome": "pass",
+      "viewport_height_px": 900,
+      "viewport_id": "dc-879772219f0a26bd56a098fa3237490e",
+      "viewport_width_px": 1440
+    },
+    {
+      "component_id": "dc-b325b9af5f5508e04ccb67f580723532",
+      "fields": [
+        {
+          "change": "unchanged",
+          "field_id": "layout.display",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.fully_in_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.intersects_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.rect",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.visible",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.tag",
+          "reason": "preserved",
+          "rule_id": "rule.exact_tag",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.text",
+          "reason": "preserved",
+          "rule_id": "rule.exact_text",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.background_color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_size",
+          "reason": "preserved",
+          "rule_id": "rule.font_size",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_weight",
+          "reason": "preserved",
+          "rule_id": "rule.font_weight",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.radius",
+          "reason": "preserved",
+          "rule_id": "rule.radius",
+          "status": "pass"
+        }
+      ],
+      "outcome": "pass",
+      "viewport_height_px": 900,
+      "viewport_id": "dc-879772219f0a26bd56a098fa3237490e",
+      "viewport_width_px": 1440
+    },
+    {
+      "component_id": "dc-badc3254b1df827ea989e663dd7b3a95",
+      "fields": [
+        {
+          "change": "unchanged",
+          "field_id": "layout.display",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.fully_in_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.intersects_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.rect",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.visible",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.tag",
+          "reason": "preserved",
+          "rule_id": "rule.exact_tag",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.text",
+          "reason": "preserved",
+          "rule_id": "rule.exact_text",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.background_color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_size",
+          "reason": "preserved",
+          "rule_id": "rule.font_size",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_weight",
+          "reason": "preserved",
+          "rule_id": "rule.font_weight",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.radius",
+          "reason": "preserved",
+          "rule_id": "rule.radius",
+          "status": "pass"
+        }
+      ],
+      "outcome": "pass",
+      "viewport_height_px": 900,
+      "viewport_id": "dc-879772219f0a26bd56a098fa3237490e",
+      "viewport_width_px": 1440
+    },
+    {
+      "component_id": "dc-4a28c5e4b1a06b904f9dbbb254f8d050",
+      "fields": [
+        {
+          "change": "unchanged",
+          "field_id": "layout.display",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.fully_in_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.intersects_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.rect",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.visible",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.tag",
+          "reason": "preserved",
+          "rule_id": "rule.exact_tag",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.text",
+          "reason": "preserved",
+          "rule_id": "rule.exact_text",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.background_color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_size",
+          "reason": "preserved",
+          "rule_id": "rule.font_size",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_weight",
+          "reason": "preserved",
+          "rule_id": "rule.font_weight",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.radius",
+          "reason": "preserved",
+          "rule_id": "rule.radius",
+          "status": "pass"
+        }
+      ],
+      "outcome": "pass",
+      "viewport_height_px": 900,
+      "viewport_id": "dc-879772219f0a26bd56a098fa3237490e",
+      "viewport_width_px": 1440
+    },
+    {
+      "component_id": "dc-eb8d07d26dce9d5a7b3245c4df7aa84b",
+      "fields": [
+        {
+          "change": "unchanged",
+          "field_id": "keyboard.first_tab_target",
+          "reason": "preserved",
+          "rule_id": "rule.exact_keyboard",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "keyboard.focus_visible",
+          "reason": "preserved",
+          "rule_id": "rule.exact_keyboard",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "keyboard.keyboard_focused",
+          "reason": "preserved",
+          "rule_id": "rule.exact_keyboard",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "keyboard.outline_color",
+          "reason": "preserved",
+          "rule_id": "rule.exact_keyboard",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "keyboard.outline_offset",
+          "reason": "preserved",
+          "rule_id": "rule.exact_keyboard",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "keyboard.outline_style",
+          "reason": "preserved",
+          "rule_id": "rule.exact_keyboard",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "keyboard.outline_width",
+          "reason": "preserved",
+          "rule_id": "rule.exact_keyboard",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "keyboard.scroll_x",
+          "reason": "preserved",
+          "rule_id": "rule.exact_keyboard",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "keyboard.scroll_y",
+          "reason": "preserved",
+          "rule_id": "rule.exact_keyboard",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.display",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.fully_in_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.intersects_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.rect",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.visible",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.focus_visible",
+          "reason": "preserved",
+          "rule_id": "rule.focus",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.role",
+          "reason": "preserved",
+          "rule_id": "rule.role",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.tag",
+          "reason": "preserved",
+          "rule_id": "rule.exact_tag",
+          "status": "pass"
+        },
+        {
+          "change": "intended",
+          "field_id": "semantic.text",
+          "reason": "intended_change",
+          "rule_id": "rule.exact_text",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.background_color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_size",
+          "reason": "preserved",
+          "rule_id": "rule.font_size",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_weight",
+          "reason": "preserved",
+          "rule_id": "rule.font_weight",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.radius",
+          "reason": "preserved",
+          "rule_id": "rule.radius",
+          "status": "pass"
+        }
+      ],
+      "outcome": "pass",
+      "viewport_height_px": 900,
+      "viewport_id": "dc-879772219f0a26bd56a098fa3237490e",
+      "viewport_width_px": 1440
+    },
+    {
+      "component_id": "dc-ed122eedf93c3f43a51d19b6479da32e",
+      "fields": [
+        {
+          "change": "unchanged",
+          "field_id": "layout.display",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.fully_in_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.intersects_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.rect",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.visible",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.tag",
+          "reason": "preserved",
+          "rule_id": "rule.exact_tag",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.text",
+          "reason": "preserved",
+          "rule_id": "rule.exact_text",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.background_color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_size",
+          "reason": "preserved",
+          "rule_id": "rule.font_size",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_weight",
+          "reason": "preserved",
+          "rule_id": "rule.font_weight",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.radius",
+          "reason": "preserved",
+          "rule_id": "rule.radius",
+          "status": "pass"
+        }
+      ],
+      "outcome": "pass",
+      "viewport_height_px": 900,
+      "viewport_id": "dc-879772219f0a26bd56a098fa3237490e",
+      "viewport_width_px": 1440
+    },
+    {
+      "component_id": "dc-d5deca093abda285308a9b679c0357bc",
+      "fields": [
+        {
+          "change": "unchanged",
+          "field_id": "screenshot.region",
+          "reason": "preserved",
+          "rule_id": "rule.pixel",
+          "status": "pass"
+        }
+      ],
+      "outcome": "pass",
+      "viewport_height_px": 900,
+      "viewport_id": "dc-879772219f0a26bd56a098fa3237490e",
+      "viewport_width_px": 1440
+    },
+    {
+      "component_id": "dc-83c7177ced2d8e2624b07e6835e4b8ef",
+      "fields": [
+        {
+          "change": "unchanged",
+          "field_id": "screenshot.region",
+          "reason": "preserved",
+          "rule_id": "rule.pixel",
+          "status": "pass"
+        }
+      ],
+      "outcome": "pass",
+      "viewport_height_px": 900,
+      "viewport_id": "dc-879772219f0a26bd56a098fa3237490e",
+      "viewport_width_px": 1440
+    },
+    {
+      "component_id": "dc-361cd69a963e68bc17323f10133d9cab",
+      "fields": [
+        {
+          "change": "unchanged",
+          "field_id": "layout.display",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.fully_in_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.intersects_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.rect",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.visible",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.tag",
+          "reason": "preserved",
+          "rule_id": "rule.exact_tag",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.text",
+          "reason": "preserved",
+          "rule_id": "rule.exact_text",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.background_color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_size",
+          "reason": "preserved",
+          "rule_id": "rule.font_size",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_weight",
+          "reason": "preserved",
+          "rule_id": "rule.font_weight",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.radius",
+          "reason": "preserved",
+          "rule_id": "rule.radius",
+          "status": "pass"
+        }
+      ],
+      "outcome": "pass",
+      "viewport_height_px": 844,
+      "viewport_id": "dc-2f9eb5e9150617830648bbbc9833ba5f",
+      "viewport_width_px": 390
+    },
+    {
+      "component_id": "dc-43012fc5ee8677de54f24f219696c921",
+      "fields": [
+        {
+          "change": "unchanged",
+          "field_id": "layout.scroll_height",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.scroll_width",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.scroll_x",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.scroll_y",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.viewport_height",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.viewport_width",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        }
+      ],
+      "outcome": "pass",
+      "viewport_height_px": 844,
+      "viewport_id": "dc-2f9eb5e9150617830648bbbc9833ba5f",
+      "viewport_width_px": 390
+    },
+    {
+      "component_id": "dc-39c1306e7c83cadcfb2f51d1152382d0",
+      "fields": [
+        {
+          "change": "unchanged",
+          "field_id": "layout.display",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.fully_in_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.intersects_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.rect",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.visible",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.tag",
+          "reason": "preserved",
+          "rule_id": "rule.exact_tag",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.text",
+          "reason": "preserved",
+          "rule_id": "rule.exact_text",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.background_color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_size",
+          "reason": "preserved",
+          "rule_id": "rule.font_size",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_weight",
+          "reason": "preserved",
+          "rule_id": "rule.font_weight",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.radius",
+          "reason": "preserved",
+          "rule_id": "rule.radius",
+          "status": "pass"
+        }
+      ],
+      "outcome": "pass",
+      "viewport_height_px": 844,
+      "viewport_id": "dc-2f9eb5e9150617830648bbbc9833ba5f",
+      "viewport_width_px": 390
+    },
+    {
+      "component_id": "dc-b325b9af5f5508e04ccb67f580723532",
+      "fields": [
+        {
+          "change": "unchanged",
+          "field_id": "layout.display",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.fully_in_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.intersects_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.rect",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.visible",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.tag",
+          "reason": "preserved",
+          "rule_id": "rule.exact_tag",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.text",
+          "reason": "preserved",
+          "rule_id": "rule.exact_text",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.background_color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_size",
+          "reason": "preserved",
+          "rule_id": "rule.font_size",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_weight",
+          "reason": "preserved",
+          "rule_id": "rule.font_weight",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.radius",
+          "reason": "preserved",
+          "rule_id": "rule.radius",
+          "status": "pass"
+        }
+      ],
+      "outcome": "pass",
+      "viewport_height_px": 844,
+      "viewport_id": "dc-2f9eb5e9150617830648bbbc9833ba5f",
+      "viewport_width_px": 390
+    },
+    {
+      "component_id": "dc-badc3254b1df827ea989e663dd7b3a95",
+      "fields": [
+        {
+          "change": "unchanged",
+          "field_id": "layout.display",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.fully_in_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.intersects_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.rect",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.visible",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.tag",
+          "reason": "preserved",
+          "rule_id": "rule.exact_tag",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.text",
+          "reason": "preserved",
+          "rule_id": "rule.exact_text",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.background_color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_size",
+          "reason": "preserved",
+          "rule_id": "rule.font_size",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_weight",
+          "reason": "preserved",
+          "rule_id": "rule.font_weight",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.radius",
+          "reason": "preserved",
+          "rule_id": "rule.radius",
+          "status": "pass"
+        }
+      ],
+      "outcome": "pass",
+      "viewport_height_px": 844,
+      "viewport_id": "dc-2f9eb5e9150617830648bbbc9833ba5f",
+      "viewport_width_px": 390
+    },
+    {
+      "component_id": "dc-4a28c5e4b1a06b904f9dbbb254f8d050",
+      "fields": [
+        {
+          "change": "unchanged",
+          "field_id": "layout.display",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.fully_in_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.intersects_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.rect",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.visible",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.tag",
+          "reason": "preserved",
+          "rule_id": "rule.exact_tag",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.text",
+          "reason": "preserved",
+          "rule_id": "rule.exact_text",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.background_color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_size",
+          "reason": "preserved",
+          "rule_id": "rule.font_size",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_weight",
+          "reason": "preserved",
+          "rule_id": "rule.font_weight",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.radius",
+          "reason": "preserved",
+          "rule_id": "rule.radius",
+          "status": "pass"
+        }
+      ],
+      "outcome": "pass",
+      "viewport_height_px": 844,
+      "viewport_id": "dc-2f9eb5e9150617830648bbbc9833ba5f",
+      "viewport_width_px": 390
+    },
+    {
+      "component_id": "dc-eb8d07d26dce9d5a7b3245c4df7aa84b",
+      "fields": [
+        {
+          "change": "unchanged",
+          "field_id": "keyboard.first_tab_target",
+          "reason": "preserved",
+          "rule_id": "rule.exact_keyboard",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "keyboard.focus_visible",
+          "reason": "preserved",
+          "rule_id": "rule.exact_keyboard",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "keyboard.keyboard_focused",
+          "reason": "preserved",
+          "rule_id": "rule.exact_keyboard",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "keyboard.outline_color",
+          "reason": "preserved",
+          "rule_id": "rule.exact_keyboard",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "keyboard.outline_offset",
+          "reason": "preserved",
+          "rule_id": "rule.exact_keyboard",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "keyboard.outline_style",
+          "reason": "preserved",
+          "rule_id": "rule.exact_keyboard",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "keyboard.outline_width",
+          "reason": "preserved",
+          "rule_id": "rule.exact_keyboard",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "keyboard.scroll_x",
+          "reason": "preserved",
+          "rule_id": "rule.exact_keyboard",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "keyboard.scroll_y",
+          "reason": "preserved",
+          "rule_id": "rule.exact_keyboard",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.display",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.fully_in_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.intersects_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.rect",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.visible",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.focus_visible",
+          "reason": "preserved",
+          "rule_id": "rule.focus",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.role",
+          "reason": "preserved",
+          "rule_id": "rule.role",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.tag",
+          "reason": "preserved",
+          "rule_id": "rule.exact_tag",
+          "status": "pass"
+        },
+        {
+          "change": "intended",
+          "field_id": "semantic.text",
+          "reason": "intended_change",
+          "rule_id": "rule.exact_text",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.background_color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_size",
+          "reason": "preserved",
+          "rule_id": "rule.font_size",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_weight",
+          "reason": "preserved",
+          "rule_id": "rule.font_weight",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.radius",
+          "reason": "preserved",
+          "rule_id": "rule.radius",
+          "status": "pass"
+        }
+      ],
+      "outcome": "pass",
+      "viewport_height_px": 844,
+      "viewport_id": "dc-2f9eb5e9150617830648bbbc9833ba5f",
+      "viewport_width_px": 390
+    },
+    {
+      "component_id": "dc-ed122eedf93c3f43a51d19b6479da32e",
+      "fields": [
+        {
+          "change": "unchanged",
+          "field_id": "layout.display",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.fully_in_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.intersects_viewport",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.rect",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "layout.visible",
+          "reason": "preserved",
+          "rule_id": "rule.exact_layout",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.tag",
+          "reason": "preserved",
+          "rule_id": "rule.exact_tag",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.text",
+          "reason": "preserved",
+          "rule_id": "rule.exact_text",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.background_color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.color",
+          "reason": "preserved",
+          "rule_id": "rule.color",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_size",
+          "reason": "preserved",
+          "rule_id": "rule.font_size",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.font_weight",
+          "reason": "preserved",
+          "rule_id": "rule.font_weight",
+          "status": "pass"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.radius",
+          "reason": "preserved",
+          "rule_id": "rule.radius",
+          "status": "pass"
+        }
+      ],
+      "outcome": "pass",
+      "viewport_height_px": 844,
+      "viewport_id": "dc-2f9eb5e9150617830648bbbc9833ba5f",
+      "viewport_width_px": 390
+    },
+    {
+      "component_id": "dc-d5deca093abda285308a9b679c0357bc",
+      "fields": [
+        {
+          "change": "unchanged",
+          "field_id": "screenshot.region",
+          "reason": "preserved",
+          "rule_id": "rule.pixel",
+          "status": "pass"
+        }
+      ],
+      "outcome": "pass",
+      "viewport_height_px": 844,
+      "viewport_id": "dc-2f9eb5e9150617830648bbbc9833ba5f",
+      "viewport_width_px": 390
+    },
+    {
+      "component_id": "dc-83c7177ced2d8e2624b07e6835e4b8ef",
+      "fields": [
+        {
+          "change": "unchanged",
+          "field_id": "screenshot.region",
+          "reason": "preserved",
+          "rule_id": "rule.pixel",
+          "status": "pass"
+        }
+      ],
+      "outcome": "pass",
+      "viewport_height_px": 844,
+      "viewport_id": "dc-2f9eb5e9150617830648bbbc9833ba5f",
+      "viewport_width_px": 390
+    }
+  ],
+  "violations": []
+}

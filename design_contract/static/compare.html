@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'sha256-{{HASH}}';img-src data:;connect-src 'none';object-src 'none';frame-src 'none';font-src 'none';media-src 'none';base-uri 'none';form-action 'none'">
+<title>Design Contract 0.2 — Visual review</title><style>{{CSS}}</style></head>
+<body>
+<a class="skip" href="#visual-review">Skip to visual review</a>
+<header class="masthead">
+ <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 4H4v24h3M25 4h3v24h-3" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M10 8h12v5H10zm0 10h8v6h-8z" fill="currentColor"/></svg><div><strong>Design Contract</strong><small>Visual review · v0.2</small></div></div>
+ <nav aria-label="Review sections"><a href="#visual-review">Compare</a><a href="#map-review">Pixel map</a><a href="#review-summary">Evidence</a></nav>
+ <span class="archive-tag"><span aria-hidden="true"></span> Archived fixture</span>
+</header>
+<main>
+ <section class="headline"><div><p class="kicker">Northwind Review / Captured synthetic fixture</p><h1>See what changed.</h1><p class="lead">Inspect the exact recorded image pair, then separate changed pixels inside the permitted area from protected regressions.</p></div>
+ <div class="contract-outcome" id="contract-outcome"><span>Recorded fixture contract</span><strong id="contract-word">Unknown</strong><p id="scenario-label"></p><div id="contract-counts"></div></div></section>
+ <aside class="boundary-strip"><div><strong>Historical evidence, not live approval.</strong><p>Exact selected release bytes only. Captured within the original fixture batch; no current site or owner identity is verified.</p></div><button type="button" disabled>Promote unavailable</button></aside>
+ <section id="visual-review" class="section" aria-labelledby="visual-heading">
+  <div class="section-head"><div><p class="kicker">01 / Matched image pair</p><h2 id="visual-heading">Before &amp; after</h2><p>One locked viewport and capture state at a time. Zoom uses the re-encoded full-resolution RGB pixels, not an upscaled preview.</p></div><span class="identity" id="comparison-alias"></span></div>
+  <div class="review-toolbar">
+   <div class="controls-group"><span class="control-label" id="viewport-label">Viewport</span><div class="segments" role="group" aria-labelledby="viewport-label"><button type="button" data-view="desktop" aria-pressed="true">Desktop</button><button type="button" data-view="mobile" aria-pressed="false">Mobile</button></div></div>
+   <div class="controls-group"><span class="control-label" id="capture-label">Capture state</span><div class="segments" role="group" aria-labelledby="capture-label"><button type="button" data-state="rest" aria-pressed="true">At rest</button><button type="button" data-state="keyboard" aria-pressed="false">Keyboard focus</button></div></div>
+   <div class="controls-group zoom-group"><span class="control-label" id="zoom-label">Zoom</span><div class="segments" role="group" aria-labelledby="zoom-label"><button type="button" data-zoom="fit" aria-pressed="true">Fit</button><button type="button" data-zoom="one" aria-pressed="false">1:1</button><button type="button" data-zoom="two" aria-pressed="false">2×</button></div></div>
+  </div>
+  <p id="selection-live" role="status" class="selection-live"></p>
+  <div class="metric-band" id="metric-band"></div>
+  <div class="pair">
+   <article class="frame"><header><span class="frame-number">A</span><div><h3>Baseline</h3><small id="baseline-size"></small></div><span class="frame-tag">Recorded</span></header><div id="baseline-scroll" class="image-scroll" tabindex="0" role="region" aria-label="Scrollable baseline image"><img id="baseline-image" alt="Recorded synthetic baseline screenshot"></div></article>
+   <article class="frame"><header><span class="frame-number candidate-mark">B</span><div><h3>Candidate</h3><small id="candidate-size"></small></div><span class="frame-tag">Recorded</span></header><div id="candidate-scroll" class="image-scroll" tabindex="0" role="region" aria-label="Scrollable candidate image"><img id="candidate-image" alt="Recorded synthetic candidate screenshot"></div></article>
+  </div>
+  <p class="fineprint">At 1:1 or 2×, use the scrollable image surfaces with keyboard or touch. Both images are generated losslessly from the actual selected RGB capture; no original metadata is included.</p>
+ </section>
+ <section id="map-review" class="section" aria-labelledby="map-heading">
+  <div class="section-head"><div><p class="kicker">02 / Scope overlay</p><h2 id="map-heading">Where did pixels change?</h2><p>Exact RGB difference, without smoothing or a perceptual threshold. Even one changed channel counts.</p></div></div>
+  <div class="map-layout"><article class="frame map-frame"><header><div><h3 id="map-title">Difference heatmap</h3><small id="map-size"></small></div><div class="segments" role="group" aria-label="Derived image mode"><button type="button" data-map="difference" aria-pressed="true">Difference</button><button type="button" data-map="regions" aria-pressed="false">Protection</button></div></header><div id="map-scroll" class="image-scroll" tabindex="0" role="region" aria-label="Scrollable derived pixel map"><img id="map-image" alt="Derived pixel map"></div></article>
+   <aside class="map-inspector"><div id="selected-outcome" class="selected-outcome"></div><div id="map-legend" class="legend"></div><h3>Exact region accounting</h3><div id="region-stats"></div><p class="note" id="region-note"></p><p class="fineprint">A region permission is not approval of arbitrary changes inside it. Pixel equality alone does not establish accessibility, semantic correctness or good design.</p></aside></div>
+ </section>
+ <section id="review-summary" class="section" aria-labelledby="summary-heading"><div class="section-head"><div><p class="kicker">03 / Evidence record</p><h2 id="summary-heading">All recorded comparisons</h2><p>Two viewport sizes × rest and keyboard focus; same independently pinned fixture set.</p></div><a id="summary-export" class="download" download="design-contract-comparison.json" aria-label="Download concise comparison JSON">Export JSON</a></div><div class="summary-table" id="summary-table"></div><article class="boundary"><h3>What this does not establish</h3><p>Images compare the recorded synthetic fixture, not a current website. Source authentication, actual owner authorization and live promotion are unavailable. The archived contract verdict was recomputed by the original selected gate; a visual region result is not the whole contract.</p></article></section>
+ <footer><span>Design Contract · Original offline visual review</span><span id="set-alias"></span></footer>
+</main>
+<noscript>Enable JavaScript to inspect these exact archived fixture captures. No remote action or service is connected.</noscript>
+<script id="comparison-model" type="application/json">{{MODEL}}</script><script>{{SCRIPT}}</script></body></html>

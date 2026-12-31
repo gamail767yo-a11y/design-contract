@@ -1,0 +1,29 @@
+name: Tests
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  offline-fixtures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install visual fixture decoder
+        run: python -m pip install -r requirements-visual.txt
+      - name: Validate exact selected capture inventory
+        working-directory: evidence/northwind-fixture
+        run: sha256sum --check ../../CAPTURE.SHA256SUMS
+      - name: Full offline tests
+        run: PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -s tests -v
+      - name: Exercise local visual review CLI
+        run: |
+          python -m design_contract.comparison --bundle evidence/northwind-fixture --expected-batch-sha256 e026b15a6b3be69f5088907052ca71fd67621856367628127c7e7fc9a9ff0f84 --revision approved-cta --output local-approved
+          python -c "import json; from pathlib import Path; s=json.loads(Path('local-approved/comparison.json').read_text()); assert s['contract_fixture_outcome']=='pass' and not s['authorized']; assert all(x['changed_in_protected_pixels']==0 for x in s['comparisons'])"

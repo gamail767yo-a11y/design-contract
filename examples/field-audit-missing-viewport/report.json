@@ -1,0 +1,332 @@
+{
+  "authorized": false,
+  "baseline_digest": "dc-d6f0e36c24b81b4728ad75f93d0d2964",
+  "baseline_revision": "dc-d59dc47fe01258eb4b6048e0fc337688",
+  "candidate_revision": "dc-5b96045a7a456111afb43e2560746d9f",
+  "intent_digest": "dc-fad4f3ac5d8638669d002c658a66202d",
+  "mode": "offline_fixture",
+  "outcome": "unknown",
+  "promoted": false,
+  "schema": "design-contract.report.v1",
+  "site_id": "dc-f088435c2c1872548e07e832db927063",
+  "targets": [
+    {
+      "component_id": "dc-d33c60fed2da3f96c81501b97ff027a9",
+      "fields": [
+        {
+          "change": "unchanged",
+          "field_id": "screenshot.region",
+          "reason": "candidate_incomplete",
+          "rule_id": "rule.pixel",
+          "status": "unknown"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.focus_visible",
+          "reason": "candidate_incomplete",
+          "rule_id": "rule.focus",
+          "status": "unknown"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.role",
+          "reason": "candidate_incomplete",
+          "rule_id": "rule.role",
+          "status": "unknown"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.color",
+          "reason": "candidate_incomplete",
+          "rule_id": "rule.color",
+          "status": "unknown"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.spacing",
+          "reason": "candidate_incomplete",
+          "rule_id": "rule.spacing",
+          "status": "unknown"
+        }
+      ],
+      "outcome": "unknown",
+      "viewport_height_px": 900,
+      "viewport_id": "dc-6045122dc51d9669790078dea8058c4d",
+      "viewport_width_px": 1440
+    },
+    {
+      "component_id": "dc-a9c52077939a2e31f491131c1506f70f",
+      "fields": [
+        {
+          "change": "unchanged",
+          "field_id": "screenshot.region",
+          "reason": "candidate_incomplete",
+          "rule_id": "rule.pixel",
+          "status": "unknown"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.focus_visible",
+          "reason": "candidate_incomplete",
+          "rule_id": "rule.focus",
+          "status": "unknown"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "semantic.role",
+          "reason": "candidate_incomplete",
+          "rule_id": "rule.role",
+          "status": "unknown"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.color",
+          "reason": "candidate_incomplete",
+          "rule_id": "rule.color",
+          "status": "unknown"
+        },
+        {
+          "change": "unchanged",
+          "field_id": "token.spacing",
+          "reason": "candidate_incomplete",
+          "rule_id": "rule.spacing",
+          "status": "unknown"
+        }
+      ],
+      "outcome": "unknown",
+      "viewport_height_px": 900,
+      "viewport_id": "dc-6045122dc51d9669790078dea8058c4d",
+      "viewport_width_px": 1440
+    },
+    {
+      "component_id": "dc-d33c60fed2da3f96c81501b97ff027a9",
+      "fields": [
+        {
+          "change": "unknown",
+          "field_id": "screenshot.region",
+          "reason": "missing_target_evidence",
+          "rule_id": "rule.pixel",
+          "status": "unknown"
+        },
+        {
+          "change": "unknown",
+          "field_id": "semantic.focus_visible",
+          "reason": "missing_target_evidence",
+          "rule_id": "rule.focus",
+          "status": "unknown"
+        },
+        {
+          "change": "unknown",
+          "field_id": "semantic.role",
+          "reason": "missing_target_evidence",
+          "rule_id": "rule.role",
+          "status": "unknown"
+        },
+        {
+          "change": "unknown",
+          "field_id": "token.color",
+          "reason": "missing_target_evidence",
+          "rule_id": "rule.color",
+          "status": "unknown"
+        },
+        {
+          "change": "unknown",
+          "field_id": "token.spacing",
+          "reason": "missing_target_evidence",
+          "rule_id": "rule.spacing",
+          "status": "unknown"
+        }
+      ],
+      "outcome": "unknown",
+      "viewport_height_px": 844,
+      "viewport_id": "dc-3c73d0145c19418576f706575db6ae9e",
+      "viewport_width_px": 390
+    },
+    {
+      "component_id": "dc-a9c52077939a2e31f491131c1506f70f",
+      "fields": [
+        {
+          "change": "unknown",
+          "field_id": "screenshot.region",
+          "reason": "missing_target_evidence",
+          "rule_id": "rule.pixel",
+          "status": "unknown"
+        },
+        {
+          "change": "unknown",
+          "field_id": "semantic.focus_visible",
+          "reason": "missing_target_evidence",
+          "rule_id": "rule.focus",
+          "status": "unknown"
+        },
+        {
+          "change": "unknown",
+          "field_id": "semantic.role",
+          "reason": "missing_target_evidence",
+          "rule_id": "rule.role",
+          "status": "unknown"
+        },
+        {
+          "change": "unknown",
+          "field_id": "token.color",
+          "reason": "missing_target_evidence",
+          "rule_id": "rule.color",
+          "status": "unknown"
+        },
+        {
+          "change": "unknown",
+          "field_id": "token.spacing",
+          "reason": "missing_target_evidence",
+          "rule_id": "rule.spacing",
+          "status": "unknown"
+        }
+      ],
+      "outcome": "unknown",
+      "viewport_height_px": 844,
+      "viewport_id": "dc-3c73d0145c19418576f706575db6ae9e",
+      "viewport_width_px": 390
+    }
+  ],
+  "violations": [
+    {
+      "component_id": "dc-d33c60fed2da3f96c81501b97ff027a9",
+      "field_id": "screenshot.region",
+      "reason": "candidate_incomplete",
+      "status": "unknown",
+      "viewport_id": "dc-6045122dc51d9669790078dea8058c4d"
+    },
+    {
+      "component_id": "dc-d33c60fed2da3f96c81501b97ff027a9",
+      "field_id": "semantic.focus_visible",
+      "reason": "candidate_incomplete",
+      "status": "unknown",
+      "viewport_id": "dc-6045122dc51d9669790078dea8058c4d"
+    },
+    {
+      "component_id": "dc-d33c60fed2da3f96c81501b97ff027a9",
+      "field_id": "semantic.role",
+      "reason": "candidate_incomplete",
+      "status": "unknown",
+      "viewport_id": "dc-6045122dc51d9669790078dea8058c4d"
+    },
+    {
+      "component_id": "dc-d33c60fed2da3f96c81501b97ff027a9",
+      "field_id": "token.color",
+      "reason": "candidate_incomplete",
+      "status": "unknown",
+      "viewport_id": "dc-6045122dc51d9669790078dea8058c4d"
+    },
+    {
+      "component_id": "dc-d33c60fed2da3f96c81501b97ff027a9",
+      "field_id": "token.spacing",
+      "reason": "candidate_incomplete",
+      "status": "unknown",
+      "viewport_id": "dc-6045122dc51d9669790078dea8058c4d"
+    },
+    {
+      "component_id": "dc-a9c52077939a2e31f491131c1506f70f",
+      "field_id": "screenshot.region",
+      "reason": "candidate_incomplete",
+      "status": "unknown",
+      "viewport_id": "dc-6045122dc51d9669790078dea8058c4d"
+    },
+    {
+      "component_id": "dc-a9c52077939a2e31f491131c1506f70f",
+      "field_id": "semantic.focus_visible",
+      "reason": "candidate_incomplete",
+      "status": "unknown",
+      "viewport_id": "dc-6045122dc51d9669790078dea8058c4d"
+    },
+    {
+      "component_id": "dc-a9c52077939a2e31f491131c1506f70f",
+      "field_id": "semantic.role",
+      "reason": "candidate_incomplete",
+      "status": "unknown",
+      "viewport_id": "dc-6045122dc51d9669790078dea8058c4d"
+    },
+    {
+      "component_id": "dc-a9c52077939a2e31f491131c1506f70f",
+      "field_id": "token.color",
+      "reason": "candidate_incomplete",
+      "status": "unknown",
+      "viewport_id": "dc-6045122dc51d9669790078dea8058c4d"
+    },
+    {
+      "component_id": "dc-a9c52077939a2e31f491131c1506f70f",
+      "field_id": "token.spacing",
+      "reason": "candidate_incomplete",
+      "status": "unknown",
+      "viewport_id": "dc-6045122dc51d9669790078dea8058c4d"
+    },
+    {
+      "component_id": "dc-d33c60fed2da3f96c81501b97ff027a9",
+      "field_id": "screenshot.region",
+      "reason": "missing_target_evidence",
+      "status": "unknown",
+      "viewport_id": "dc-3c73d0145c19418576f706575db6ae9e"
+    },
+    {
+      "component_id": "dc-d33c60fed2da3f96c81501b97ff027a9",
+      "field_id": "semantic.focus_visible",
+      "reason": "missing_target_evidence",
+      "status": "unknown",
+      "viewport_id": "dc-3c73d0145c19418576f706575db6ae9e"
+    },
+    {
+      "component_id": "dc-d33c60fed2da3f96c81501b97ff027a9",
+      "field_id": "semantic.role",
+      "reason": "missing_target_evidence",
+      "status": "unknown",
+      "viewport_id": "dc-3c73d0145c19418576f706575db6ae9e"
+    },
+    {
+      "component_id": "dc-d33c60fed2da3f96c81501b97ff027a9",
+      "field_id": "token.color",
+      "reason": "missing_target_evidence",
+      "status": "unknown",
+      "viewport_id": "dc-3c73d0145c19418576f706575db6ae9e"
+    },
+    {
+      "component_id": "dc-d33c60fed2da3f96c81501b97ff027a9",
+      "field_id": "token.spacing",
+      "reason": "missing_target_evidence",
+      "status": "unknown",
+      "viewport_id": "dc-3c73d0145c19418576f706575db6ae9e"
+    },
+    {
+      "component_id": "dc-a9c52077939a2e31f491131c1506f70f",
+      "field_id": "screenshot.region",
+      "reason": "missing_target_evidence",
+      "status": "unknown",
+      "viewport_id": "dc-3c73d0145c19418576f706575db6ae9e"
+    },
+    {
+      "component_id": "dc-a9c52077939a2e31f491131c1506f70f",
+      "field_id": "semantic.focus_visible",
+      "reason": "missing_target_evidence",
+      "status": "unknown",
+      "viewport_id": "dc-3c73d0145c19418576f706575db6ae9e"
+    },
+    {
+      "component_id": "dc-a9c52077939a2e31f491131c1506f70f",
+      "field_id": "semantic.role",
+      "reason": "missing_target_evidence",
+      "status": "unknown",
+      "viewport_id": "dc-3c73d0145c19418576f706575db6ae9e"
+    },
+    {
+      "component_id": "dc-a9c52077939a2e31f491131c1506f70f",
+      "field_id": "token.color",
+      "reason": "missing_target_evidence",
+      "status": "unknown",
+      "viewport_id": "dc-3c73d0145c19418576f706575db6ae9e"
+    },
+    {
+      "component_id": "dc-a9c52077939a2e31f491131c1506f70f",
+      "field_id": "token.spacing",
+      "reason": "missing_target_evidence",
+      "status": "unknown",
+      "viewport_id": "dc-3c73d0145c19418576f706575db6ae9e"
+    }
+  ]
+}

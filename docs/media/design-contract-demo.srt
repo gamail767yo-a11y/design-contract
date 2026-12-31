@@ -1,0 +1,24 @@
+1
+00:00:00,000 --> 00:00:04,190
+Design changes should not quietly alter the rest of the interface.
+
+2
+00:00:04,567 --> 00:00:08,872
+Run the local comparison on the independently pinned Northwind fixture.
+
+3
+00:00:09,233 --> 00:00:14,963
+The intended button edit changed thirteen hundred ninety-two pixels, all inside the permitted region.
+
+4
+00:00:15,333 --> 00:00:20,193
+Zero protected pixels changed. The rest state and keyboard captures agree.
+
+5
+00:00:20,567 --> 00:00:29,402
+The focus loss example is different. Nothing changes at rest, but keyboard focus changes one thousand nine hundred eighty-eight protected pixels.
+
+6
+00:00:29,767 --> 00:00:36,787
+Inspect the exact captures, zoom, and export JSON. A fixture pass is not live approval.
+
