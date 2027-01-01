@@ -6,9 +6,18 @@ A local-first **visual regression gate for human and AI-assisted UI edits**. Com
 
 `v0.3 candidate` · `Python 3.12+` · `Local PNG check` · `JSON + offline HTML` · `MIT`
 
+**See the recorded original fixture results first — no installation required:**
+
+- Intended button text edit: **PASS, 1,392 allowed / 0 protected changes.** [Actual JSON report](examples/user-pair-allowed/report.json) · [Download HTML report](examples/user-pair-allowed/review.html).
+- Lost keyboard-focus ring: **FAIL, 1,988 protected changes.** [Actual JSON report](examples/user-pair-fail/report.json) · [390 px-wide browser capture of the report](docs/media/v03-protected-failure-mobile.png).
+
+The HTML reports are self-contained; download and open them locally (GitHub's file view is not an HTML host). Both results are exact comparisons of the included synthetic screenshots, not live website measurements.
+
+[Try the bundled proof](#try-the-bundled-proof) · [Try your screenshots](#compare-your-own-screenshots) · [Install requirements](#quickstart) · [Examples and scope](docs/user-screenshot-check.md)
+
 [![Actual local user-pair CLI report: 1,392 allowed changes and 0 protected](docs/media/v03-screenshot-report.png)](docs/user-screenshot-check.md)
 
-[Try your screenshots](#quickstart) · [Examples and scope](docs/user-screenshot-check.md) · [Original fixture walkthrough](docs/media/design-contract-demo.mp4) · [Evidence model](#evidence-model-archived-fixture)
+[Original fixture walkthrough](docs/media/design-contract-demo.mp4) · [Evidence model](#evidence-model-archived-fixture)
 
 > **The new v0.3 candidate compares explicitly selected local PNG files; the independently pinned v0.2 synthetic fixture workflow remains separate and unchanged.** A pixel-scope PASS only describes the supplied samples and declared scope. It does not certify design quality, a live website, source authenticity, accessibility or permission to deploy.
 
@@ -59,16 +68,18 @@ Open `local-review/review.html` for the before/after, exact difference heatmap a
 - `--summary-only` omits images from the local output; the JSON still identifies the bounds of allowed and protected changes.
 - `--before-sha256`, `--after-sha256` and `--policy-sha256` bind to independently recorded expected digests, when available. They are optional and do not authenticate who selected the captures.
 
-Use the exact included pair to try it without your own files:
+### Try the bundled proof
+
+From the checkout after [installing the pinned requirements](#quickstart), use the exact included pair without your own screenshots (choose a new output directory):
 
 ```bash
 python -m design_contract.check \
   --before evidence/northwind-fixture/base-desktop-rest.png \
   --after evidence/northwind-fixture/approved-cta-desktop-rest.png \
-  --allow 222,312,260,49 --require-change --output local-review
+  --allow 222,312,260,49 --require-change --output bundled-review
 ```
 
-This produces **1,392 changed pixels, all allowed, zero protected changes**. Download the [actual allowed review](examples/user-pair-allowed/review.html) or [protected-failure review](examples/user-pair-fail/review.html) and open locally (GitHub file views are not HTML hosts). The protected keyboard-focus regression instead yields **1,988 protected changes** when no allowed rectangles are provided. Both numbers were derived from the exact selected original fixtures, not a marketing mockup.
+This produces **1,392 changed pixels, all allowed, zero protected changes** in `bundled-review/report.json`. Open `bundled-review/review.html` for the exact comparison and heatmap. Download the [actual allowed review](examples/user-pair-allowed/review.html) or [protected-failure review](examples/user-pair-fail/review.html) and open locally (GitHub file views are not HTML hosts). The protected keyboard-focus regression instead yields **1,988 protected changes** when no allowed rectangles are provided. Both numbers were derived from the exact selected original fixtures, not a marketing mockup.
 
 **Privacy:** the default HTML report embeds both selected screenshots; it is intended for local inspection, not automatic sharing. Use `--summary-only` when screenshots should not be included (hashes and region coordinates still identify the selected evidence).
 
